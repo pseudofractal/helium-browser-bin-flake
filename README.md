@@ -5,7 +5,7 @@ It packages the *pre-compiled upstream binaries* using `autoPatchelfHook`, ensur
 
 Thanks to [playleft](https://aur.archlinux.org/packages/helium-browser-bin) whose AUR this is based on.
 
-- Current Version: `0.13.2.1`
+- Current Version: `0.14.3.1`
 
 ## Credits and License
 

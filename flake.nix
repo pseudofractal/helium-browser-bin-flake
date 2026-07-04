@@ -22,7 +22,7 @@
         } or (throw "unsupported system: ${system}");
 
       pname = "helium";
-      version = "0.13.2.1";
+      version = "0.14.3.1";
     in {
       packages.default = pkgs.stdenv.mkDerivation {
         inherit pname version;
@@ -31,8 +31,8 @@
           url = "https://github.com/imputnet/helium-linux/releases/download/${version}/${pname}-${version}-${archSuffix}.tar.xz";
           sha256 =
             if system == "x86_64-linux"
-            then "3b21c86dd118041c8568435ad160fb5a853380baf211a4f8eeef05913ece63e7"
-            else "397450a452f7ac657ed24a19e199988a862e088c40dbf72e3a0ecfe3c1a65a52";
+            then "98404a938f96f4c8b2bbb92bed0422fd60c7e1591ec6bd69c4dc5e8b67212793"
+            else "8fa248704be9ec4475a306ffed407ad777d600b24021c005f7dd9b2e707e3448";
         };
 
         nativeBuildInputs = with pkgs; [
